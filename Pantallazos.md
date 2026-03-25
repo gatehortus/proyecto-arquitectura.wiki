@@ -6,31 +6,28 @@ Capturas de las 3 secciones más importantes de la aplicación.
 
 ## 1. Dashboard Principal
 
-El dashboard muestra los KPIs principales del sistema: total de facturas, facturas pendientes, facturas conciliadas y total de proveedores. Incluye gráficos interactivos (distribución por estado y montos por proveedor) y tablas con las facturas y conciliaciones más recientes.
+El dashboard muestra los KPIs principales del sistema: proveedores registrados, facturas pendientes, monto pendiente total y conciliaciones ejecutadas. Incluye gráficos interactivos: distribución de facturas por estado (gráfico de dona) y pagos recientes por fecha (gráfico de barras).
 
 **Ruta:** `/`
 
-> *Para agregar los pantallazos, capture las imágenes de la aplicación corriendo y agréguelas editando esta página del wiki.*
+![Dashboard Principal](screenshot_dashboard.png)
 
 ---
 
-## 2. Procesamiento OCR de Facturas
+## 2. OCR - Lectura de Facturas
 
-La sección de OCR permite al usuario cargar una imagen de factura y ver los datos extraídos automáticamente: número de factura, monto y fecha, junto con el porcentaje de confianza del reconocimiento.
+La sección de OCR permite al usuario cargar una imagen de factura (JPG, PNG, PDF) mediante drag & drop o selección de archivo. El sistema procesa la imagen con Tesseract OCR y extrae automáticamente: número de factura, monto total y fecha de emisión, junto con un porcentaje de confianza.
 
 **Ruta:** `/facturas/ocr/`
 
+![OCR Lectura de Facturas](screenshot_ocr.png)
+
 ---
 
-## 3. Ejecución de Conciliación
+## 3. Detalle de Conciliación
 
-La sección de conciliación muestra el proceso de cruce automático entre facturas, pagos y certificados bancarios. El detalle muestra cada factura con su estado asignado, el porcentaje de confianza y las coincidencias encontradas.
+La sección de conciliación muestra el resultado del cruce automático entre facturas, pagos y certificados bancarios. Presenta KPIs del proceso (total facturas, conciliadas, pendientes, estado) y una tabla detallada con cada factura, su tipo de coincidencia (Exacta, Parcial, No encontrada), porcentaje de confianza con barra visual, referencia de pago y observaciones.
 
 **Ruta:** `/conciliacion/`
 
----
-
-> **Para agregar capturas:**
-> 1. Ejecute la aplicación con `docker-compose up`
-> 2. Navegue a cada sección y tome un pantallazo
-> 3. Edite esta página en GitHub Wiki y suba las imágenes directamente
+![Detalle de Conciliación](screenshot_conciliacion.png)
