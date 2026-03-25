@@ -10,7 +10,9 @@
 
 | Nombre | Rol |
 |--------|-----|
-| Santiago García | Arquitecto / Desarrollador |
+| Gabriel Atehortúa | Arquitecto / Desarrollador |
+| Isabel Acevedo | Desarrolladora |
+| Samuel Granados | Desarrollador |
 
 ## Tecnologías
 
